@@ -24,7 +24,7 @@ Le cours est composé de **plus de 25 leçons** couvrant :
 
 ## 💡 Prérequis
 
-- Un ordinateur sous Linux
+- Un ordinateur (Windows, macOS ou Linux)
 - Aucune connaissance préalable en programmation
 - Envie d'apprendre !
 
